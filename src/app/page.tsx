@@ -6,10 +6,11 @@ import Navigation from '@/components/Navigation';
 import AboutSection from '@/components/sections/AboutSection';
 import SkillsSection from '@/components/sections/SkillsSection';
 import ProjectsSection from '@/components/sections/ProjectsSection';
-import ResearchSection from '@/components/sections/ResearchSection';
-import ExperienceSection from '@/components/sections/ExperienceSection';
-import BlogSection from '@/components/sections/BlogSection';
-import AchievementsSection from '@/components/sections/AchievementsSection';
+import AgricultureFocusSection from '@/components/sections/AgricultureFocusSection';
+import DatasetsSection from '@/components/sections/DatasetsSection';
+import RoadmapSection from '@/components/sections/RoadmapSection';
+import GitHubSection from '@/components/sections/GitHubSection';
+import ResearchExperimentsSection from '@/components/sections/ResearchExperimentsSection';
 import ContactSection from '@/components/sections/ContactSection';
 
 export default function Home() {
@@ -26,10 +27,11 @@ export default function Home() {
     about: <AboutSection />,
     skills: <SkillsSection />,
     projects: <ProjectsSection />,
-    research: <ResearchSection />,
-    experience: <ExperienceSection />,
-    blog: <BlogSection />,
-    achievements: <AchievementsSection />,
+    agriculture: <AgricultureFocusSection />,
+    datasets: <DatasetsSection />,
+    roadmap: <RoadmapSection />,
+    github: <GitHubSection />,
+    research: <ResearchExperimentsSection />,
     contact: <ContactSection />,
   };
 

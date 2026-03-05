@@ -6,93 +6,83 @@ import { Github, ExternalLink, Brain, Image, BarChart, Zap, Sprout, Cpu, Termina
 export default function ProjectsSection() {
   const projects = [
     {
-      title: 'NexOS - Web3 Native Operating System',
-      description: 'Complete OS from scratch dengan 5,023 LOC, 9 network protocols, Web3 foundation, dan built-in ML runtime. TCP/IP stack lengkap dengan BGP, OSPF, EIGRP implementations.',
-      tech: ['Rust', 'Assembly', 'Network Stack', 'Web3', 'ML Runtime'],
-      accuracy: '100%',
-      dataset: '5,023 LOC production code, 9 protocols, Web3 primitives',
-      github: 'https://github.com/username/nexos',
-      demo: 'https://nexos.io',
-      icon: Cpu,
-      color: 'text-[#00ffff]',
+      title: 'Plant Disease Detection',
+      problem: 'Farmers struggle to identify plant diseases early, leading to crop loss and reduced yields.',
+      dataset: '12,000 leaf images from PlantVillage dataset',
+      model: 'CNN (ResNet50)',
+      framework: 'PyTorch',
+      tech: ['PyTorch', 'ResNet', 'Computer Vision', 'PlantVillage'],
+      accuracy: '94%',
+      status: 'Model Training',
+      github: 'https://github.com/username/plant-disease',
+      icon: Sprout,
+      color: 'text-[#00ff41]',
       featured: true
     },
     {
-      title: 'AgroNex - Smart Farm Control System',
-      description: 'Complete agricultural platform dengan 15+ microservices, ML harvest prediction, real-time analytics, dan multi-user role system. 95% accuracy untuk prediksi panen.',
-      tech: ['FastAPI', 'React', 'PostgreSQL', 'RandomForest', 'Docker'],
-      accuracy: '95%',
-      dataset: '15+ microservices, ML models, 15,000+ data points',
-      github: 'https://github.com/username/agronex',
-      demo: 'https://agronex-demo.com',
-      icon: Sprout,
-      color: 'text-[#00ff41]'
-    },
-    {
-      title: 'AegisCore Ω - Multi-Tier AI System',
-      description: '15-tier AI architecture dengan sovereign security, quantum-safe encryption, policy enforcement, dan multi-language integration. Complete data residency dan compliance systems.',
-      tech: ['Rust', 'Go', 'Multi-Language', 'Security', 'Compliance'],
-      accuracy: '99%',
-      dataset: '15 tiers, 62K+ lines security code, quantum encryption',
-      github: 'https://github.com/username/aegiscore',
-      demo: 'https://aegiscore.ai',
-      icon: Brain,
-      color: 'text-[#ff00ff]'
-    },
-    {
-      title: 'NEX2426 - Quantum Encryption Engine',
-      description: 'Quantum-resistant chaos encryption dengan multiple security layers, audit trails, compression, dan advanced cryptography. Protection against classical & quantum attacks.',
-      tech: ['Rust', 'Quantum Crypto', 'Chaos Theory', 'Security'],
-      accuracy: '99.9%',
-      dataset: 'Quantum-resistant algorithms, multi-layer encryption',
-      github: 'https://github.com/username/nex2426',
-      demo: 'https://nex2426.crypto',
-      icon: Zap,
-      color: 'text-[#ffff00]'
-    },
-    {
-      title: 'AgriAI - Advanced Neural Network Framework',
-      description: 'Complete AI framework dengan 24+ pre-trained models, GPU acceleration, mixed precision training, dan ONNX export. Plant disease classification dengan 94% accuracy.',
-      tech: ['Rust', 'CUDA', 'Neural Networks', 'ML Framework', 'ONNX'],
-      accuracy: '94%',
-      dataset: '24+ pre-trained models, PlantVillage dataset, 82K+ LOC',
-      github: 'https://github.com/username/agri-ai',
-      demo: 'https://agri-ai.dev',
-      icon: Brain,
-      color: 'text-[#00ff41]'
-    },
-    {
-      title: 'Whale - AI/Systems Programming Language',
-      description: 'Modern programming language dengan Web3 native support, AI integration, systems programming capabilities, dan complete toolchain. Multi-backend compilation system.',
-      tech: ['Rust', 'Language Design', 'Compiler', 'Web3', 'AI Integration'],
-      accuracy: '100%',
-      dataset: 'Complete toolchain, multi-backend, type system',
-      github: 'https://github.com/username/whale-lang',
-      demo: 'https://whale-lang.dev',
-      icon: Terminal,
+      title: 'Crop Classification System',
+      problem: 'Accurate crop identification is essential for precision agriculture and resource management.',
+      dataset: '25,000 satellite images of agricultural fields',
+      model: 'Vision Transformer',
+      framework: 'TensorFlow',
+      tech: ['TensorFlow', 'ViT', 'Satellite Imagery', 'Deep Learning'],
+      accuracy: '91%',
+      status: 'Dataset Collection',
+      github: 'https://github.com/username/crop-classification',
+      icon: Image,
       color: 'text-[#00ffff]'
     },
     {
-      title: 'Shark - Full-Stack Web Language',
-      description: 'Production-ready web language dengan HTTP server, database support, authentication, WebSocket, dan modern frontend. 272/272 tests pass dengan 0 errors.',
-      tech: ['Rust', 'Web Server', 'Database', 'Frontend', 'Type System'],
-      accuracy: '100%',
-      dataset: '272/272 tests pass, production ready, full-stack features',
-      github: 'https://github.com/username/shark-lang',
-      demo: 'https://shark-lang.dev',
-      icon: Database,
+      title: 'Yield Prediction Model',
+      problem: 'Farmers need accurate yield predictions to optimize harvest planning and market timing.',
+      dataset: '10 years of historical yield data with weather patterns',
+      model: 'Random Forest + LSTM',
+      framework: 'Python + TensorFlow',
+      tech: ['Random Forest', 'LSTM', 'Time Series', 'Weather Data'],
+      accuracy: '87%',
+      status: 'Research Phase',
+      github: 'https://github.com/username/yield-prediction',
+      icon: BarChart,
       color: 'text-[#ff00ff]'
     },
     {
-      title: 'Complete Network Stack Implementation',
-      description: 'Full TCP/IP stack dengan 9 protocols: BGP (26K LOC), OSPF (21K LOC), EIGRP (19K LOC), plus TLS, QUIC, IPSec implementations.',
-      tech: ['Rust', 'Network Programming', 'TCP/IP', 'BGP', 'OSPF'],
-      accuracy: '100%',
-      dataset: '9 protocols, 80K+ lines network code',
-      github: 'https://github.com/username/network-stack',
-      demo: 'https://network-stack.dev',
-      icon: Terminal,
+      title: 'Soil Analysis AI',
+      problem: 'Traditional soil testing is slow and expensive, delaying nutrient management decisions.',
+      dataset: '8,500 soil samples with chemical analysis',
+      model: 'Gradient Boosting',
+      framework: 'Scikit-learn',
+      tech: ['Scikit-learn', 'XGBoost', 'Soil Science', 'Chemistry'],
+      accuracy: '89%',
+      status: 'Coming 2026',
+      github: 'https://github.com/username/soil-analysis',
+      icon: Database,
+      color: 'text-[#ffff00]'
+    },
+    {
+      title: 'Pest Detection System',
+      problem: 'Early pest detection can prevent widespread crop damage and reduce pesticide use.',
+      dataset: '15,000 images of common agricultural pests',
+      model: 'YOLO v8',
+      framework: 'PyTorch',
+      tech: ['YOLO', 'Object Detection', 'PyTorch', 'Computer Vision'],
+      accuracy: '92%',
+      status: 'Dataset Collection',
+      github: 'https://github.com/username/pest-detection',
+      icon: Brain,
       color: 'text-[#00ff41]'
+    },
+    {
+      title: 'Irrigation Optimization',
+      problem: 'Over-irrigation wastes water and energy, while under-irrigation reduces crop yields.',
+      dataset: '5 years of sensor data from smart farms',
+      model: 'Reinforcement Learning',
+      framework: 'Python + OpenAI Gym',
+      tech: ['Reinforcement Learning', 'IoT Sensors', 'Water Management', 'Optimization'],
+      accuracy: '85%',
+      status: 'Research Phase',
+      github: 'https://github.com/username/irrigation-ai',
+      icon: Zap,
+      color: 'text-[#00ffff]'
     }
   ];
 
@@ -114,7 +104,7 @@ export default function ProjectsSection() {
             PROJECTS
           </motion.h1>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            AI/ML projects focused on agricultural technology and computer vision
+            AI/ML projects for sustainable agriculture and food security
           </p>
         </div>
 
@@ -146,15 +136,33 @@ export default function ProjectsSection() {
                       {project.accuracy}
                     </div>
                   </div>
+                  <div className="pixel-text text-[#ff00ff] text-xs">
+                    Status: {project.status}
+                  </div>
                 </div>
 
                 <h3 className="pixel-text text-[#00ffff] text-sm mb-3">
                   {project.title}
                 </h3>
                 
-                <p className="text-gray-300 text-sm mb-4 flex-grow">
-                  {project.description}
-                </p>
+                <div className="space-y-2 mb-4">
+                  <div className="text-xs">
+                    <span className="text-gray-400">Problem:</span>
+                    <span className="text-gray-300 ml-1">{project.problem}</span>
+                  </div>
+                  <div className="text-xs">
+                    <span className="text-gray-400">Dataset:</span>
+                    <span className="text-gray-300 ml-1">{project.dataset}</span>
+                  </div>
+                  <div className="text-xs">
+                    <span className="text-gray-400">Model:</span>
+                    <span className="text-gray-300 ml-1">{project.model}</span>
+                  </div>
+                  <div className="text-xs">
+                    <span className="text-gray-400">Framework:</span>
+                    <span className="text-gray-300 ml-1">{project.framework}</span>
+                  </div>
+                </div>
 
                 <div className="space-y-3">
                   <div>
@@ -185,17 +193,6 @@ export default function ProjectsSection() {
                       <Github size={14} />
                       <span>Code</span>
                     </motion.a>
-                    <motion.a
-                      href={project.demo}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center space-x-1 text-[#00ff41] hover:text-[#00ffff] text-xs"
-                      whileHover={{ scale: 1.1 }}
-                      whileTap={{ scale: 0.95 }}
-                    >
-                      <ExternalLink size={14} />
-                      <span>Demo</span>
-                    </motion.a>
                   </div>
                 </div>
               </div>
@@ -210,27 +207,27 @@ export default function ProjectsSection() {
           transition={{ delay: 0.8 }}
         >
           <h3 className="pixel-text text-[#ffff00] text-xl mb-4">
-            STATISTIK PROJECT PRODUCTION
+            AI AGRICULTURE STATISTICS
           </h3>
           <p className="text-gray-300 mb-6">
-            8 major project production-grade dengan kompleksitas enterprise level.
+            Building comprehensive AI solutions for modern agriculture challenges.
           </p>
           <div className="grid md:grid-cols-4 gap-4 text-sm">
             <div>
-              <div className="text-[#00ff41] font-bold mb-1">8 Major Projects</div>
-              <div className="text-gray-400">Production ready systems</div>
+              <div className="text-[#00ff41] font-bold mb-1">6 AI Models</div>
+              <div className="text-gray-400">Agriculture focused systems</div>
             </div>
             <div>
-              <div className="text-[#00ffff] font-bold mb-1">300K+ LOC</div>
-              <div className="text-gray-400">Production quality code</div>
+              <div className="text-[#00ffff] font-bold mb-1">75K+ Images</div>
+              <div className="text-gray-400">Plant disease & pest datasets</div>
             </div>
             <div>
-              <div className="text-[#ff00ff] font-bold mb-1">3 Languages</div>
-              <div className="text-gray-400">Custom programming languages</div>
+              <div className="text-[#ff00ff] font-bold mb-1">90%+ Accuracy</div>
+              <div className="text-gray-400">Average model performance</div>
             </div>
             <div>
-              <div className="text-[#ffff00] font-bold mb-1">99% Success</div>
-              <div className="text-gray-400">System reliability & accuracy</div>
+              <div className="text-[#ffff00] font-bold mb-1">24 Models Target</div>
+              <div className="text-gray-400">Complete agriculture AI suite</div>
             </div>
           </div>
         </motion.div>

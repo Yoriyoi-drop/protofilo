@@ -9,67 +9,71 @@ import {
   Brain,
   Image,
   BarChart3,
-  Terminal
+  Terminal,
+  Zap,
+  Sprout
 } from 'lucide-react';
 
 export default function SkillsSection() {
   const skillCategories = [
     {
-      title: 'SYSTEM PROGRAMMING',
+      title: 'AI / DATA',
       color: 'text-[#00ff41]',
-      skills: [
-        { name: 'Rust', level: 98, icon: Code },
-        { name: 'Assembly', level: 95, icon: Terminal },
-        { name: 'C/C++', level: 92, icon: Terminal },
-        { name: 'Go', level: 90, icon: Code },
-      ]
-    },
-    {
-      title: 'AI & MACHINE LEARNING',
-      color: 'text-[#00ffff]',
       skills: [
         { name: 'Python', level: 98, icon: Brain },
-        { name: 'TensorFlow', level: 95, icon: Brain },
-        { name: 'FastAPI', level: 93, icon: Code },
-        { name: 'Data Processing', level: 95, icon: Database },
-        { name: 'ML Models', level: 97, icon: Brain },
-        { name: 'Computer Vision', level: 94, icon: Image },
+        { name: 'PyTorch', level: 95, icon: Brain },
+        { name: 'TensorFlow', level: 92, icon: Brain },
+        { name: 'OpenCV', level: 90, icon: Image },
+        { name: 'Pandas', level: 94, icon: Database },
+        { name: 'Scikit-learn', level: 93, icon: Brain },
       ]
     },
     {
-      title: 'PROGRAMMING LANGUAGES',
+      title: 'SYSTEMS',
+      color: 'text-[#00ffff]',
+      skills: [
+        { name: 'Linux', level: 97, icon: Terminal },
+        { name: 'Git', level: 95, icon: Github },
+        { name: 'Docker', level: 88, icon: Container },
+        { name: 'Kubernetes', level: 82, icon: Container },
+        { name: 'CI/CD', level: 85, icon: Code },
+        { name: 'Cloud Platforms', level: 87, icon: Database },
+      ]
+    },
+    {
+      title: 'LOW LEVEL',
       color: 'text-[#ff00ff]',
       skills: [
-        { name: 'Language Design', level: 95, icon: Code },
-        { name: 'Compiler Development', level: 93, icon: Terminal },
-        { name: 'Runtime Systems', level: 90, icon: Database },
-        { name: 'Parser Implementation', level: 92, icon: Code },
-        { name: 'Type Systems', level: 88, icon: Code },
-        { name: 'JIT Compilation', level: 85, icon: Terminal },
+        { name: 'Rust', level: 93, icon: Code },
+        { name: 'C/C++', level: 88, icon: Terminal },
+        { name: 'Assembly', level: 75, icon: Terminal },
+        { name: 'System Programming', level: 85, icon: Terminal },
+        { name: 'Memory Management', level: 82, icon: Database },
+        { name: 'Performance Optimization', level: 90, icon: Zap },
       ]
     },
     {
-      title: 'WEB & FULL STACK',
+      title: 'ML SPECIALIZATIONS',
       color: 'text-[#ffff00]',
       skills: [
-        { name: 'React', level: 94, icon: Code },
-        { name: 'TypeScript', level: 91, icon: Code },
-        { name: 'PostgreSQL', level: 90, icon: Database },
-        { name: 'Docker', level: 92, icon: Container },
-        { name: 'API Design', level: 95, icon: Code },
-        { name: 'WebSocket', level: 88, icon: Database },
+        { name: 'Computer Vision', level: 94, icon: Image },
+        { name: 'Deep Learning', level: 92, icon: Brain },
+        { name: 'Transformers', level: 85, icon: Brain },
+        { name: 'YOLO / Object Detection', level: 88, icon: Image },
+        { name: 'Time Series Analysis', level: 83, icon: BarChart3 },
+        { name: 'Transfer Learning', level: 89, icon: Brain },
       ]
     },
     {
-      title: 'SYSTEMS & NETWORKS',
+      title: 'AGRICULTURE AI',
       color: 'text-[#00ff41]',
       skills: [
-        { name: 'Linux/Unix', level: 97, icon: Terminal },
-        { name: 'Network Protocols', level: 95, icon: Database },
-        { name: 'OS Development', level: 96, icon: Terminal },
-        { name: 'QEMU', level: 88, icon: Terminal },
-        { name: 'Git', level: 95, icon: Github },
-        { name: 'Web3/Blockchain', level: 90, icon: Database },
+        { name: 'Plant Pathology', level: 78, icon: Sprout },
+        { name: 'Satellite Imagery', level: 82, icon: Image },
+        { name: 'Sensor Data Analysis', level: 85, icon: Database },
+        { name: 'Precision Agriculture', level: 80, icon: Sprout },
+        { name: 'Crop Modeling', level: 76, icon: BarChart3 },
+        { name: 'Environmental Data', level: 81, icon: Database },
       ]
     }
   ];
@@ -92,7 +96,7 @@ export default function SkillsSection() {
             KEAHLIAN
           </motion.h1>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Teknologi dan tools yang saya gunakan untuk membangun solusi AI
+            Core AI and systems skills for agricultural technology development
           </p>
         </div>
 
@@ -161,20 +165,20 @@ export default function SkillsSection() {
           transition={{ delay: 0.8 }}
         >
           <h3 className="pixel-text text-[#ffff00] text-xl mb-4">
-            KEAHLIAN INTI
+            CORE COMPETENCIES
           </h3>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="space-y-2">
-              <div className="text-[#00ff41] font-bold">Programming Languages</div>
-              <p className="text-sm text-gray-300">Language design, compilers, runtime systems, type checkers</p>
+              <div className="text-[#00ff41] font-bold">AI/ML Engineering</div>
+              <p className="text-sm text-gray-300">Deep learning, computer vision, agricultural AI models</p>
             </div>
             <div className="space-y-2">
-              <div className="text-[#00ffff] font-bold">AI Systems Architecture</div>
-              <p className="text-sm text-gray-300">Multi-layer AI, neural networks, ML frameworks, training systems</p>
+              <div className="text-[#00ffff] font-bold">Systems Development</div>
+              <p className="text-sm text-gray-300">High-performance computing, edge AI, optimization</p>
             </div>
             <div className="space-y-2">
-              <div className="text-[#ff00ff] font-bold">Operating Systems</div>
-              <p className="text-sm text-gray-300">From-scratch OS, TCP/IP stack, kernel programming, Web3 integration</p>
+              <div className="text-[#ff00ff] font-bold">Agriculture Domain</div>
+              <p className="text-sm text-gray-300">Plant pathology, precision farming, crop science</p>
             </div>
           </div>
         </motion.div>

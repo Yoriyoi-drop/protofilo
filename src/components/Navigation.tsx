@@ -10,14 +10,15 @@ interface NavigationProps {
 
 export default function Navigation({ activeSection, setActiveSection }: NavigationProps) {
   const navItems = [
-    { id: 'about', label: 'Tentang' },
-    { id: 'skills', label: 'Keahlian' },
-    { id: 'projects', label: 'Proyek' },
-    { id: 'research', label: 'Riset' },
-    { id: 'experience', label: 'Pengalaman' },
-    { id: 'blog', label: 'Blog' },
-    { id: 'achievements', label: 'Prestasi' },
-    { id: 'contact', label: 'Kontak' },
+    { id: 'about', label: 'About' },
+    { id: 'skills', label: 'Skills' },
+    { id: 'projects', label: 'Projects' },
+    { id: 'agriculture', label: 'AI Agriculture' },
+    { id: 'datasets', label: 'Datasets' },
+    { id: 'roadmap', label: 'Roadmap' },
+    { id: 'github', label: 'GitHub' },
+    { id: 'research', label: 'Research' },
+    { id: 'contact', label: 'Contact' },
   ];
 
   return (
