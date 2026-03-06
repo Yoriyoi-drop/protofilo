@@ -94,17 +94,6 @@ export default function ProjectsSection() {
     
     // Development Tools
     {
-      title: 'Kompres Lossless',
-      description: 'Alat kompresi gambar lossless dengan optimasi PNG/JPEG dan archive creation untuk backup dengan ukuran minimal',
-      category: 'tools',
-      tech: ['Python', 'Pillow', 'tar.xz'],
-      status: 'Development Phase',
-      github: 'https://github.com/whale-d/development-tools/k',
-      icon: Image,
-      color: 'text-[#00ffff]',
-      details: 'PNG/JPEG optimization, lossless compression, archive creation'
-    },
-    {
       title: 'Encrypt Utility',
       description: 'Tool enkripsi/dekripsi data untuk keamanan file dan komunikasi',
       category: 'tools',
